@@ -30,6 +30,7 @@ git rebase 4.5.3-5.1
 
 If there are conflicts, resolve them manually.
 - Check your code change by following [this instructions](https://moodledev.io/general/development/tools/nodejs) to run NodeJS and Grunt.
+- Run grunt shifter on yui files.
 
 Push to `ucsf-kaltura`:
 ```
