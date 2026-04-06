@@ -32,6 +32,16 @@ If there are conflicts, resolve them manually.
 - Check your code change by following [this instructions](https://moodledev.io/general/development/tools/nodejs) to run NodeJS and Grunt.
 - Run grunt shifter on yui files.
 
+Depending on what specific files you are working on, you can be more surgical with your commands to save time:
+
+Command | What it does
+-- | --
+`npx grunt js` | The "Build All" command. It processes both AMD and YUI modules across the entire site.
+`npx grunt amd` | Focuses only on modern AMD modules (renaming .js to .min.js).
+`npx grunt shifter` | Focuses only on legacy YUI modules (creating -debug.js and -min.js).
+`npx grunt watch` | Monitors your files and automatically regenerates the minified versions whenever you save a change.
+
+
 Push to `ucsf-kaltura`:
 ```
 git push -u ucsf-kaltura kaltura-UCSFCLE_501_STABLE:UCSFCLE_501_STABLE
