@@ -34,7 +34,8 @@ git checkout -b UCSFCLE_502_STABLE
 # Set up CI Workflow for the new branch
 It would be easier to fix test failures if some CI workflows were enabled on this repo. Otherwise, we will have to add these plugins to a Moodle repo in order to see these test failures. And every time we want to test a fix, we have to merge and push a few times to reach our Moodle repo to run the tests. (I will try to keep the following commits in this branch [here](https://github.com/ctam/kaltura-moodle_plugin/commits/MOODLE_502/Adding_CI_workflows) for future reference.)
 
-Add `moodle-ci.yml` workflow to test each plugins (Future improvement note: Consider renaming this to `moodle-ci-for-plugins.yml`...)
+Add `moodle-ci.yml` workflow to test each plugins
+> ***Future improvement note:*** *Consider renaming this to `moodle-ci-for-plugins.yml`...*
 - Create `moodle-ci.yml` under `.github/workflows/` from this [workflow file](https://github.com/moodlehq/moodle-plugin-ci/blob/main/gha.dist.yml) from Moodle HQ. [be41f16](https://github.com/ctam/kaltura-moodle_plugin/commit/be41f16de799332e389399fee498fda3f6e0ae6b)
 - [Add plugin matrix to test every plugins in the repo](https://github.com/ctam/kaltura-moodle_plugin/commit/f87c037b30ca4452d1041ac90007dc87d7576104)
 
