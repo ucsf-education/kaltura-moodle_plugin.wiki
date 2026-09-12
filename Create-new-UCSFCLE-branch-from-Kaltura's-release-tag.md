@@ -63,61 +63,14 @@ Now we will fix or apply patches for tests that are still failing the Moodle's c
 - [Issue #394: Kaltura filter causes core unit test to fail in Moodle 3.11 and 4.0
 ](https://github.com/kaltura/moodle_plugin/issues/394): [PR #522](https://github.com/kaltura/moodle_plugin/pull/522)
 
+## Move to the plugins to `public` folder
+With Moodle 5 and up, plugins should reside in `public` folder so that we can merge it with Moodle core (5.0 and up).
 
-- [The sources in the MOODLE_501_DEV should all be in a public/ folder](https://github.com/kaltura/moodle_plugin/issues/490)
-
-# Move to the plugins to `public` folder
-Update `.gitignore` file to prefix plugin's path with `public`:
-```diff
-# ignore all files
-*
-
-# except our plugins':
-
-!mod/kalvidassign/**/*
-!mod/kalvidres/**/*
-
-!filter/kaltura/**/*
-
-!local/kaltura/**/*
-!local/kalturamediagallery/**/*
-!local/mymedia/**/*
-
-!lib/editor/tinymce/plugins/kalturamedia/**/*
-
-!createPackage.sh
-!incrementVersion.sh
-
-+# New path for Moodle 5 & up:
-+
-+!public/mod/kalvidassign/**/*
-+!public/mod/kalvidres/**/*
-+
-+!public/filter/kaltura/**/*
-+
-+!public/local/kaltura/**/*
-+!public/local/kalturamediagallery/**/*
-+!public/local/mymedia/**/*
-+
-+!public/lib/editor/tinymce/plugins/kalturamedia/**/*
-+
-+!public/createPackage.sh
-+!public/incrementVersion.sh
-```
-
-With Moodle 5 and up, plugins should reside in `public` folder. So, we will move all the plugins and script files to `public` and commit changes:
-```sh
-mkdir public
-mv blocks public/ && mv filter public/ && mv lib public/ && mv local public/ && mv mod public/ && mv *.sh public/
-git add .
-git commit -am "Update .gitignore file and move plugins into the public folder"
-```
-
-Apply patches:
-- [MDL-87086](https://moodle.atlassian.net/browse/MDL-87086) `test_send_notification_with_summary_to_user` fails if an additional assignsubmission plugin is installed. (Fixes are in the ticket.)
-```sh
-
-```
+Apply these PR and commit:
+- [Issue #490: The sources in the MOODLE_501_DEV should all be in a public/ folder](https://github.com/kaltura/moodle_plugin/issues/490): [PR #534](https://github.com/kaltura/moodle_plugin/pull/534)
+- Resolve `.gitignore` conflict: combine both changes.
+- Fix the plugin paths in workflow:
+[Update plugin paths with 'public/' prefix in workflow files](https://github.com/ctam/kaltura-moodle_plugin/commit/d04e4a1b749a9fe82cebd76834d2e6adaaa11c82)
 
 Push it to Github:
 ```sh
