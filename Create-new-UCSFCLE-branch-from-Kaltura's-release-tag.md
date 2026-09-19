@@ -47,6 +47,7 @@ Update these files to run the desired Moodle versions, PHP versions, database ty
 
 - [Comment out failing checks in moodle-ci.yml for now](https://github.com/ctam/kaltura-moodle_plugin/commit/0e271f8196a43e6ae30ad14fa9ffa8f526b2889c)
 - [Update push.yml to use php 8.4, comment out checks on grunt and pgsql](https://github.com/ctam/kaltura-moodle_plugin/commit/951311ced364ced8bda9e0e3e8b409d6cd7e0331)
+- **This was committed later, but uncomment checks on grunt**
 - [Apply MDL-87086 patch on Moodle core install*](https://github.com/ctam/kaltura-moodle_plugin/commit/62605ea8aeef9c5f8d09b1d057632d05a5bd9900)
 *Check [MDL-87086](https://moodle.atlassian.net/browse/MDL-87086) to see if it has been accepted to Moodle core yet before applying it.
 
@@ -63,6 +64,8 @@ Now we will fix or apply patches for tests that are still failing the Moodle's c
 - [Issue #473: Failing plugin_checks_test::test_db_install_file tests](https://github.com/kaltura/moodle_plugin/issues/473): [PR #533](https://github.com/kaltura/moodle_plugin/pull/533)
 - [Issue #394: Kaltura filter causes core unit test to fail in Moodle 3.11 and 4.0
 ](https://github.com/kaltura/moodle_plugin/issues/394): [PR #522](https://github.com/kaltura/moodle_plugin/pull/522)
+- [Issue #423: eslint error: Promise executor functions should not be async no-async-promise-executor](https://github.com/kaltura/moodle_plugin/issues/423): [PR #536](https://github.com/kaltura/moodle_plugin/pull/536)
+
 
 ## Move to the plugins to `public` folder
 With Moodle 5 and up, plugins should reside in `public` folder so that we can merge it with Moodle core (5.0 and up).
