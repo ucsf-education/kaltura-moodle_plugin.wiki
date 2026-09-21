@@ -47,7 +47,7 @@ Add `push.yml` workflow to run tests with Moodle
 - Create `push.yml` under `.github/workflow` from [workflow file](https://github.com/moodle/moodle/blob/MOODLE_502_STABLE/.github/workflows/push.yml) from the Moodle's repo [7f8e337](https://github.com/ctam/kaltura-moodle_plugin/commit/7f8e337f6d339d2de9b905a50ab3c33fe56f665e)
 - Update push.yml to checkout Moodle code and install plugins [4d72ebf](https://github.com/ctam/kaltura-moodle_plugin/commit/4d72ebfcb52ee401e32a08b4d2be633e6c394cfa)
 - Add cron schedule for workflow [c2a5249](https://github.com/ctam/kaltura-moodle_plugin/commit/c2a5249)
-- Update GitHub Actions workflow for Moodle [725d54d](https://github.com/ctam/kaltura-moodle_plugin/commit/725d54d)
+- Update GitHub Actions workflow for Moodle to enable Grunt checks [1d26026](https://github.com/ctam/kaltura-moodle_plugin/commit/1d26026)
 
 ```sh
 git cherry-pick 7f8e337 4d72ebf c2a5249 725d54d
