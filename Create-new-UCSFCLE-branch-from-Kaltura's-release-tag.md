@@ -83,12 +83,16 @@ With Moodle 5 and up, plugins should reside in `public` folder so that we can me
 
 Apply these PR and commit:
 - [Issue #490: The sources in the MOODLE_501_DEV should all be in a public/ folder](https://github.com/kaltura/moodle_plugin/issues/490): [PR #534](https://github.com/kaltura/moodle_plugin/pull/534)
-- Resolve `.gitignore` conflict: combine both changes.
+- **Resolve `.gitignore` conflict: combine both changes.**
 - Fix the plugin paths in workflow:
 [Update plugin paths with 'public/' prefix in workflow files](https://github.com/ctam/kaltura-moodle_plugin/commit/d04e4a1b749a9fe82cebd76834d2e6adaaa11c82)
 
 ```sh
 git merge MOODLE_502-Issue#490
+
+# Resolve conflicts in .gitignore manually: accept and merge both changes, then run:
+git merge continue
+
 git cherry-pick d04e4a1 
 ```
 
