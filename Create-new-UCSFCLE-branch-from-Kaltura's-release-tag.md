@@ -91,6 +91,7 @@ Apply these PR and commit:
 git merge MOODLE_502-Issue#490
 
 # Resolve conflicts in .gitignore manually: accept and merge both changes, then run:
+git add --update
 git merge continue
 
 git cherry-pick d04e4a1 
