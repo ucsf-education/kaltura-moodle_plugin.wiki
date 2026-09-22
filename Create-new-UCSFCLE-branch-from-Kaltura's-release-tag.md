@@ -50,7 +50,7 @@ Add `push.yml` workflow to run tests with Moodle
 - Update GitHub Actions workflow for Moodle to enable Grunt checks [1d26026](https://github.com/ctam/kaltura-moodle_plugin/commit/1d26026)
 
 ```sh
-git cherry-pick 7f8e337 4d72ebf c2a5249 725d54d
+git cherry-pick 7f8e337 4d72ebf c2a5249 1d26026
 ```
 
 Update these files to run the desired Moodle versions, PHP versions, database types, and comment out failing tests that we are not going to fix for now. (Use the commits in this [MOODLE_502_DEVEL](https://github.com/ctam/kaltura-moodle_plugin/commits/MOODLE_502_DEVEL/) branch for reference.)
